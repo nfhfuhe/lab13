@@ -1,0 +1,16 @@
+<table border="1px">
+        <tr>
+            <td>id игрока</td>
+            <td>имя игрока</td>
+            <td>уровень игрока</td>
+        </tr>
+    <tbody>
+        {% for player in players %}
+            <tr>
+                <td>{{ player.playerId }}</td>
+                <td>{{ player.playerName }}</td>
+                <td>{{ player.playerLevel}}</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>

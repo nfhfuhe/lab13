@@ -1,0 +1,18 @@
+<table border="1px">
+        <tr>
+            <td>id предмета</td>
+            <td>название</td>
+            <td>редкость</td>
+            <td>цена</td>
+        </tr>
+    <tbody>
+        {% for item in items %}
+            <tr>
+                <td>{{ item.itemId }}</td>
+                <td>{{ item.itemName }}</td>
+                <td>{{ item.itemRarity}}</td>
+                <td>{{ item.itemPrice}}</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
